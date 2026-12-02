@@ -1,0 +1,12 @@
+torch>=2.2
+torchvision
+open_clip_torch
+scikit-learn
+umap-learn
+matplotlib
+pandas
+pillow
+opencv-python-headless<5  # OpenCV 5 moved Haar cascades to contrib
+tqdm
+kaggle
+six

@@ -1,0 +1,7 @@
+data/
+features/
+__pycache__/
+*.zip
+.DS_Store
+results/*.log
+docs/interview_prep.md

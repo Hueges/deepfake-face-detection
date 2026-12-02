@@ -1,0 +1,102 @@
+{
+  "dinov2 (dinov2_vitb14)": {
+    "linear_probe": {
+      "stylegan": {
+        "roc_auc": 0.9993,
+        "f1": 0.9865,
+        "acc": 0.9865,
+        "fake_recall": 0.984,
+        "real_fpr": 0.011
+      },
+      "diffusion": {
+        "roc_auc": 0.794,
+        "f1": 0.176,
+        "acc": 0.7838,
+        "fake_recall": 0.1,
+        "real_fpr": 0.011
+      }
+    },
+    "anomaly_knn": {
+      "stylegan": {
+        "roc_auc": 0.5178,
+        "f1": 0.0266,
+        "acc": 0.487,
+        "fake_recall": 0.014,
+        "real_fpr": 0.04
+      },
+      "diffusion": {
+        "roc_auc": 0.5655,
+        "f1": 0.0,
+        "acc": 0.7385,
+        "fake_recall": 0.0,
+        "real_fpr": 0.04
+      }
+    },
+    "anomaly_mahalanobis": {
+      "stylegan": {
+        "roc_auc": 0.5155,
+        "f1": 0.359,
+        "acc": 0.5125,
+        "fake_recall": 0.273,
+        "real_fpr": 0.248
+      },
+      "diffusion": {
+        "roc_auc": 0.4351,
+        "f1": 0.0636,
+        "acc": 0.5923,
+        "fake_recall": 0.06,
+        "real_fpr": 0.248
+      }
+    }
+  },
+  "clip (ViT-B-16)": {
+    "linear_probe": {
+      "stylegan": {
+        "roc_auc": 0.9928,
+        "f1": 0.9655,
+        "acc": 0.9655,
+        "fake_recall": 0.966,
+        "real_fpr": 0.035
+      },
+      "diffusion": {
+        "roc_auc": 0.3954,
+        "f1": 0.006,
+        "acc": 0.7431,
+        "fake_recall": 0.0033,
+        "real_fpr": 0.035
+      }
+    },
+    "anomaly_knn": {
+      "stylegan": {
+        "roc_auc": 0.429,
+        "f1": 0.0448,
+        "acc": 0.488,
+        "fake_recall": 0.024,
+        "real_fpr": 0.048
+      },
+      "diffusion": {
+        "roc_auc": 0.7816,
+        "f1": 0.2199,
+        "acc": 0.7654,
+        "fake_recall": 0.1433,
+        "real_fpr": 0.048
+      }
+    },
+    "anomaly_mahalanobis": {
+      "stylegan": {
+        "roc_auc": 0.2982,
+        "f1": 0.085,
+        "acc": 0.4295,
+        "fake_recall": 0.053,
+        "real_fpr": 0.194
+      },
+      "diffusion": {
+        "roc_auc": 0.7117,
+        "f1": 0.3588,
+        "acc": 0.7031,
+        "fake_recall": 0.36,
+        "real_fpr": 0.194
+      }
+    }
+  }
+}

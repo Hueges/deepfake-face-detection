@@ -1,0 +1,3 @@
+diffusers>=0.27
+transformers
+accelerate
