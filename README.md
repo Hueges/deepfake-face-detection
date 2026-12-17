@@ -9,7 +9,7 @@ matters most in practice: *does a detector trained on GAN faces catch diffusion 
 ## Approach
 
 ```
-image ──► frozen encoder (DINOv2 ViT-B/14 | CLIP ViT-B/16) ──► 768-d embedding (.npy)
+image ──► frozen encoder (DINOv2 ViT-B/14 | CLIP ViT-B/16) ──► embedding (.npy): 768-d DINOv2, 512-d CLIP
                                                                   │
                      ┌────────────────────────────────────────────┼───────────────────────────┐
                      ▼                                            ▼                           ▼
