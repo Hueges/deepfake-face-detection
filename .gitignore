@@ -5,3 +5,4 @@ __pycache__/
 .DS_Store
 results/*.log
 docs/interview_prep.md
+docs/notes.md
